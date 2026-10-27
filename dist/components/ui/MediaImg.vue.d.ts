@@ -23,8 +23,8 @@ declare const __VLS_base: import('vue').DefineComponent<__VLS_Props, {}, {}, {},
 }>, {
     alt: string;
     kind: "image" | "video";
-    imgClass: string;
     variant: "thumb" | "full";
+    imgClass: string;
     imgStyle: string | false | import('vue').CSSProperties | StyleValue[] | null;
     noCallout: boolean;
 }, {}, {}, {}, string, import('vue').ComponentProvideOptions, false, {}, any>;

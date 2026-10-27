@@ -11,11 +11,11 @@ type __VLS_Props = {
     clickToClose?: boolean;
     escToClose?: boolean;
 };
-declare var __VLS_8: {}, __VLS_10: {};
+declare var __VLS_7: {}, __VLS_9: {};
 type __VLS_Slots = {} & {
-    default?: (props: typeof __VLS_8) => any;
+    default?: (props: typeof __VLS_7) => any;
 } & {
-    extra?: (props: typeof __VLS_10) => any;
+    extra?: (props: typeof __VLS_9) => any;
 };
 declare const __VLS_base: import('vue').DefineComponent<__VLS_Props, {}, {}, {}, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {
     confirm: () => any;

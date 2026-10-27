@@ -1,5 +1,4 @@
 import { default as Autolinker } from 'autolinker/dist/Autolinker.js';
-import { default as MarkdownIt } from 'markdown-it';
 import { default as IMImage } from './image';
 import { default as User } from './user';
 import { default as IMVideo } from './video';
@@ -93,7 +92,7 @@ export declare class TextMessage extends Message {
     get string(): string;
     previewString(): string;
     static autolinker: Autolinker;
-    static md: MarkdownIt;
+    static md: import('markdown-it').MarkdownIt;
     get html(): string;
     constructor(raw: any);
     static linkfy(text: string): string;

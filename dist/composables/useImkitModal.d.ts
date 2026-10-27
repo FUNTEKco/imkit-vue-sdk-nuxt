@@ -20,4 +20,4 @@ import { UseModalOptions, UseModalReturnType } from 'vue-final-modal';
  * SDK-owned modal at the shared portal host instead. Callers may still pass
  * their own `attrs.teleportTo` to override.
  */
-export declare function useImkitModal<T extends Component = Component>(options: UseModalOptions<T>): UseModalReturnType<T>;
+export declare function useImkitModal<T extends Component = Component>(options: UseModalOptions<T>): UseModalReturnType;

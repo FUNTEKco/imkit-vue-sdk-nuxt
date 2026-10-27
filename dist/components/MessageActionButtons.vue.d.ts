@@ -27,8 +27,8 @@ declare const __VLS_export: import('vue').DefineComponent<__VLS_PublicProps, {},
     reply: () => any;
     viewReactions: () => any;
     open: () => any;
-    selectEmoji: (emoji: string) => any;
     deleteFailedMessage: () => any;
+    selectEmoji: (emoji: string) => any;
     "update:dropdownOpen": (...args: unknown[]) => any;
     dismiss: () => any;
 }, string, import('vue').PublicProps, Readonly<__VLS_PublicProps> & Readonly<{
@@ -42,8 +42,8 @@ declare const __VLS_export: import('vue').DefineComponent<__VLS_PublicProps, {},
     onReply?: (() => any) | undefined;
     onViewReactions?: (() => any) | undefined;
     onOpen?: (() => any) | undefined;
-    onSelectEmoji?: ((emoji: string) => any) | undefined;
     onDeleteFailedMessage?: (() => any) | undefined;
+    onSelectEmoji?: ((emoji: string) => any) | undefined;
     "onUpdate:dropdownOpen"?: ((...args: unknown[]) => any) | undefined;
     onDismiss?: (() => any) | undefined;
 }>, {}, {}, {}, {}, string, import('vue').ComponentProvideOptions, false, {}, any>;

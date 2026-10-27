@@ -1,0 +1,26 @@
+// node_modules/.pnpm/markstream-vue@2.0.20_vue-i18n@11.4.16_vue@3.5.44_typescript@6.0.3___vue@3.5.44_typescript@6.0.3_/node_modules/markstream-vue/dist/preCodeDiffMetrics.js
+function e(e) {
+	let t = Number.parseFloat(String(e ?? ""));
+	return Number.isFinite(t) && t > 0 ? t : 0;
+}
+function t(e, t) {
+	if (!e) return t;
+	if (e.classList.contains("markstream-pre__diff-line--collapsed")) return 32;
+	let n = e.querySelector(".markstream-pre__diff-content");
+	return Math.max(t, Math.ceil(n?.getBoundingClientRect().height ?? 0));
+}
+function n(n, r) {
+	let i = window.getComputedStyle(n), a = e(i.getPropertyValue("--markstream-pre-diff-line-height")) || e(i.lineHeight) || 18, o = n.querySelectorAll(".markstream-pre__diff-pane--original .markstream-pre__diff-line"), s = n.querySelectorAll(".markstream-pre__diff-pane--modified .markstream-pre__diff-line"), c = Array.from({ length: Math.max(o.length, s.length) }, (e, n) => {
+		let r = t(o[n] ?? null, a), i = t(s[n] ?? null, a);
+		return {
+			rowHeight: Math.max(a, r, i),
+			originalHeight: r,
+			modifiedHeight: i
+		};
+	});
+	return c.length === r.length && c.every((e, t) => {
+		let n = r[t];
+		return n && Math.abs(e.rowHeight - n.rowHeight) <= .5 && Math.abs(e.originalHeight - n.originalHeight) <= .5 && Math.abs(e.modifiedHeight - n.modifiedHeight) <= .5;
+	}) ? r : c;
+}
+export { n as measurePreCodeDiffLines };

@@ -196,6 +196,21 @@ export declare const actions: {
         uid: string;
     }): Promise<void>;
     getBlockList(this: any, roomId: string): Promise<void>;
+    enterRoomSelection(this: any, roomId?: string): void;
+    exitRoomSelection(this: any): void;
+    toggleRoomSelection(this: any, roomId: string): void;
+    setRoomSelection(this: any, roomIds: string[]): void;
+    loadAllRooms(this: any, { shouldStop }?: {
+        shouldStop?: () => boolean;
+    }): Promise<"complete" | "stale" | "incomplete">;
+    deleteRoomsForMe(this: any, roomIds: string[], { onProgress }?: {
+        onProgress?: (done: number) => void;
+    }): Promise<{
+        succeeded: string[];
+        failed: string[];
+        stale?: true;
+    }>;
+    showToast(this: any, message: string): void;
     hideMessagesFromUserInRoom(this: any, roomId: string): Promise<void>;
     sendReaction(this: any, { messageId, reaction }: {
         messageId: string;

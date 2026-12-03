@@ -2,6 +2,7 @@ type __VLS_Props = {
     title: string;
     confirmLabel: string;
     cancelLabel?: string;
+    cancelDisabled?: boolean;
     confirmVariant?: 'danger' | 'primary';
     loading?: boolean;
     disabled?: boolean;
@@ -25,6 +26,7 @@ declare const __VLS_base: import('vue').DefineComponent<__VLS_Props, {}, {}, {},
     onCancel?: (() => any) | undefined;
 }>, {
     cancelLabel: string;
+    cancelDisabled: boolean;
     confirmVariant: "danger" | "primary";
     loading: boolean;
     disabled: boolean;

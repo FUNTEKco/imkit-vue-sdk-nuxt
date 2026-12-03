@@ -27,6 +27,7 @@ export type ImkitState = {
     sortedRooms: Room[];
     numberOfFetchedRooms: number;
     numberOfTotalRooms: number;
+    isFetchingRoomPage: boolean;
     uploadProgresses: {
         [id: string]: number;
     };
@@ -53,6 +54,15 @@ export type ImkitState = {
     selectedRoomIdsForCreateFolder: {
         [roomId: string]: Date;
     };
+    isRoomSelectionMode: boolean;
+    roomSelection: {
+        [roomId: string]: true;
+    };
+    roomSelectionFailedCount: number;
+    toast: {
+        id: number;
+        message: string;
+    } | null;
     selectedFolderId: string;
     searchKeyword: string;
     searchType: SearchType;

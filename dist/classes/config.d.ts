@@ -8,6 +8,10 @@ type Config = {
     getToken?: (opts: {
         forceRefresh: boolean;
     }) => string | Promise<string>;
+    translateMessages?: (request: {
+        messageIds: string[];
+        targetLanguage: string;
+    }) => Promise<Record<string, string | null>>;
     translationApiKey: string;
     mapApiKey: string;
     mapId?: string;

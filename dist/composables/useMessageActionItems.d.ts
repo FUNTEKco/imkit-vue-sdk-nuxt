@@ -1,6 +1,6 @@
 import { LucideIcon } from 'lucide-vue-next';
 import { MaybeRefOrGetter } from 'vue';
-export type ActionType = 'reply' | 'copy' | 'translate' | 'edit' | 'unsend' | 'delete'
+export type ActionType = 'reply' | 'copy' | 'copyTranslation' | 'translate' | 'edit' | 'unsend' | 'delete'
 /**
  * Opens the reaction sheet. Its only other entry point is a 500ms
  * long-press bound to `touchstart` in ReactionList.vue, so before this
@@ -32,7 +32,8 @@ export interface ActionGroup {
 export interface MessageActionOptions {
     canReply: MaybeRefOrGetter<boolean>;
     canCopy: MaybeRefOrGetter<boolean>;
-    canTranslate?: MaybeRefOrGetter<boolean>;
+    canCopyTranslation: MaybeRefOrGetter<boolean>;
+    canTranslate: MaybeRefOrGetter<boolean>;
     canEdit: MaybeRefOrGetter<boolean>;
     isOutgoing: MaybeRefOrGetter<boolean>;
     isSuperuser: MaybeRefOrGetter<boolean>;

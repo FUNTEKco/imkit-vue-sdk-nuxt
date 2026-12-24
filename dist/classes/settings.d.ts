@@ -64,6 +64,45 @@ type Settings = {
      * consumer.
      */
     fullPageEnabled?: boolean;
+    /**
+     * How a message's translation sits next to its original text.
+     *
+     * `'stacked'` (the default) puts it under the original behind a collapsible
+     * label. `'side-by-side'` gives original and translation one column each so
+     * a reader can compare them paragraph by paragraph; there is no collapse in
+     * that layout. It only applies where the chat's message column is at least
+     * `SIDE_BY_SIDE_MIN_COLUMN_WIDTH` wide (composables/useMessageColumnWidth):
+     * on a phone, or a tablet showing the room list beside the chat, two
+     * columns leave a handful of characters per line, so those fall back to the
+     * stacked, collapsible layout.
+     */
+    translationLayout?: 'stacked' | 'side-by-side';
+    /**
+     * When messages are translated, which ones, and into which language.
+     *
+     * `mode`: `'auto'` translates text messages as they are shown,
+     * `'manual'` offers "Translate" in the message menu, `'off'` hides
+     * translation. It only applies when the host gives the SDK a translation
+     * source (`config.translateMessages`, or the legacy `translationApiKey`);
+     * without one translation is off whatever the mode. Left unset, it is
+     * `'manual'` for a host that only sets `translationApiKey` (the behaviour
+     * before this setting existed) and `'off'` otherwise.
+     *
+     * `targetLanguage`: a language tag, for example `'ja'`.
+     * `config.translateMessages` receives it as is; Google receives the closest
+     * language it supports. Left unset, the browser language
+     * (`navigator.language`) is used.
+     *
+     * `scope`: `'incoming'` (default) translates received messages only;
+     * `'all'` also translates the reader's own messages, for a screen several
+     * people read together (a shared tablet where one reader does not know the
+     * language the sender wrote in).
+     */
+    translation?: {
+        mode?: 'auto' | 'manual' | 'off';
+        targetLanguage?: string;
+        scope?: 'incoming' | 'all';
+    };
     fixedRoomEnabled: boolean;
     pinchatAiEnabled?: boolean;
     /**

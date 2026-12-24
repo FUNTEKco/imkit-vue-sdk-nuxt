@@ -11,6 +11,7 @@ type __VLS_Props = {
     ownBubbleStyle?: Record<string, string>;
     isOutgoing: boolean;
     canCopy: boolean;
+    canCopyTranslation: boolean;
     canReply: boolean;
     canTranslate: boolean;
     canEdit: boolean;
@@ -21,6 +22,7 @@ declare const __VLS_export: import('vue').DefineComponent<__VLS_Props, {}, {}, {
     edit: () => any;
     delete: () => any;
     copy: () => any;
+    copyTranslation: () => any;
     unsend: () => any;
     translate: () => any;
     reply: () => any;
@@ -30,6 +32,7 @@ declare const __VLS_export: import('vue').DefineComponent<__VLS_Props, {}, {}, {
     onEdit?: (() => any) | undefined;
     onDelete?: (() => any) | undefined;
     onCopy?: (() => any) | undefined;
+    onCopyTranslation?: (() => any) | undefined;
     onUnsend?: (() => any) | undefined;
     onTranslate?: (() => any) | undefined;
     onReply?: (() => any) | undefined;

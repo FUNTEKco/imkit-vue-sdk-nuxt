@@ -87,6 +87,8 @@ export default class Message {
 export declare class TextMessage extends Message {
     text: string;
     translatedText: string | null;
+    /** The target language `translatedText` was requested in. */
+    translatedLanguage: string | null;
     replyId: string | null;
     urls: string[];
     get string(): string;
@@ -108,6 +110,8 @@ export declare class ImageMessage extends Message {
 export declare class MixedMessage extends Message {
     text: string;
     translatedText: string | null;
+    /** The target language `translatedText` was requested in. */
+    translatedLanguage: string | null;
     replyId: string | null;
     urls: string[];
     images: IMImage[];

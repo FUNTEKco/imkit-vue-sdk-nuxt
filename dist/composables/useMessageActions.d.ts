@@ -2,6 +2,7 @@ import { ComputedRef } from 'vue';
 import { default as Message } from '../classes/message';
 export declare function useMessageActions(message: ComputedRef<Message>): {
     canCopy: ComputedRef<boolean>;
+    canCopyTranslation: ComputedRef<boolean>;
     canReply: ComputedRef<boolean>;
     canTranslate: ComputedRef<boolean>;
     canEdit: ComputedRef<boolean>;
@@ -11,6 +12,7 @@ export declare function useMessageActions(message: ComputedRef<Message>): {
     reply: () => void;
     edit: () => void;
     copy: () => void;
+    copyTranslation: () => void;
     translate: () => void;
     deleteFailedMessage: () => void;
     deleteMessage: () => void;

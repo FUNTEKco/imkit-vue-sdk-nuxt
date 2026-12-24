@@ -50,6 +50,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -82,6 +86,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -346,6 +351,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -378,6 +387,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -642,6 +652,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -674,6 +688,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -938,6 +953,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -970,6 +989,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -1234,6 +1254,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -1266,6 +1290,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -1530,6 +1555,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -1562,6 +1591,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -1826,6 +1856,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -1858,6 +1892,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -2122,6 +2157,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -2154,6 +2193,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -2418,6 +2458,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -2450,6 +2494,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -2714,6 +2759,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -2746,6 +2795,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -3010,6 +3060,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -3042,6 +3096,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;
@@ -3306,6 +3361,10 @@ declare const i18n: VueI18n.I18n<{
         fileSize: string;
         file: string;
         translation: string;
+        originalText: string;
+        translating: string;
+        translationFailed: string;
+        translationNotNeeded: string;
         search: string;
         location: string;
         sendCurrentLocation: string;
@@ -3338,6 +3397,7 @@ declare const i18n: VueI18n.I18n<{
         edit: string;
         delete: string;
         copy: string;
+        copyTranslation: string;
         unsend: string;
         translate: string;
         react: string;

@@ -3,6 +3,7 @@ type __VLS_Props = {
     messageId: string;
     direction: 'outgoing' | 'incoming';
     canCopy: boolean;
+    canCopyTranslation: boolean;
     canReply: boolean;
     canTranslate: boolean;
     canEdit: boolean;
@@ -22,6 +23,7 @@ declare const __VLS_export: import('vue').DefineComponent<__VLS_PublicProps, {},
     edit: () => any;
     delete: () => any;
     copy: () => any;
+    copyTranslation: () => any;
     unsend: () => any;
     translate: () => any;
     reply: () => any;
@@ -37,6 +39,7 @@ declare const __VLS_export: import('vue').DefineComponent<__VLS_PublicProps, {},
     onEdit?: (() => any) | undefined;
     onDelete?: (() => any) | undefined;
     onCopy?: (() => any) | undefined;
+    onCopyTranslation?: (() => any) | undefined;
     onUnsend?: (() => any) | undefined;
     onTranslate?: (() => any) | undefined;
     onReply?: (() => any) | undefined;

@@ -11,4 +11,10 @@ import { MixedMessage, TextMessage } from '../classes/message';
  * or a fresh server copy of an edited one) and when the host changes the
  * mode, the scope or the target language of a chat that is already on screen.
  */
-export declare function useAutoTranslation(message: () => TextMessage | MixedMessage): void;
+export declare function useAutoTranslation(message: () => TextMessage | MixedMessage): {
+    observe: (element: unknown) => void;
+    answer: import('vue').ComputedRef<string | null>;
+    status: import('vue').ComputedRef<"pending" | "failed" | null | undefined>;
+    retry: () => void;
+    retryable: import('vue').ComputedRef<boolean>;
+};

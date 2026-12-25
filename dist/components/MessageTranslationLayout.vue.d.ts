@@ -2,6 +2,8 @@ type __VLS_Props = {
     messageId: string;
     originalText: string;
     translatedText: string | null;
+    itemStatus?: 'failed' | 'pending' | null;
+    retryable?: boolean;
     isIncoming: boolean;
     alwaysStacked?: boolean;
 };

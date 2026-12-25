@@ -60,6 +60,7 @@ declare abstract class IMKitElementBase extends HTMLElement implements IMKitElem
     protected mount(): void;
     protected unmount(): void;
     private bridgeStoreEvents;
+    get supportsRoomTranslation(): boolean;
     setConfig(config: Partial<Config>): void;
     setRoomTag(tag: string): void;
     setChatStyle(style: unknown): void;

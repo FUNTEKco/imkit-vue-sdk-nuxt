@@ -1,6 +1,7 @@
 type __VLS_Props = {
     messageId: string;
     text: string;
+    plain?: boolean;
     sideBySide?: boolean;
     own?: boolean;
 };

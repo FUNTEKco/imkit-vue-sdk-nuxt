@@ -2,6 +2,7 @@ import { default as Callbacks } from './callbacks';
 import { default as Settings } from './settings';
 import { default as Styles } from './styles';
 type Config = {
+    roomTranslation?: import('../runtime/roomTranslation').RoomTranslation | null;
     domain: string;
     clientKey: string;
     token: string;
